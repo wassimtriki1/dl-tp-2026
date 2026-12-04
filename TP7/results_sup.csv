@@ -1,0 +1,3 @@
+tag,epochs,label_frac,seed,test_acc,total_min
+e30,30,1.0,0,0.926,3.8
+e30-frac10,30,0.1,0,0.6456,0.6
